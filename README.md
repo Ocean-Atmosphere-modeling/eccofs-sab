@@ -17,7 +17,7 @@ The longer-term goal is to couple the ocean subset to a regional WRF model for r
 | 1 | README | This page |
 | 2 | [Introduction and workflow](2_introduction_workflow/) | Workflow document, including notes on coupling and future work |
 | 3 | [Code](3_code/) | [Master script](3_code/master_script/) and the [other Python functions](3_code/functions/) that went into it |
-| 4 | [Analysis](4_analysis/) | [Hindcast run (Hurricane Erin)](4_analysis/hindcast_erin/) and [forecast run](4_analysis/forecast/) |
+| 4 | [Analysis](Analysis/) | [Hindcast run (Hurricane Erin)](Analysis/hindcast_erin/) and [forecast run](Analysis/forecast/) |
 | 5 | [Validation](5_validation/) | [Hindcast vs. observations](5_validation/hindcast_vs_obs/) (CARICOOS buoys and gliders) and [forecast vs. observations](5_validation/forecast_vs_obs/) |
 
 ## The parent model: ECCOFS
